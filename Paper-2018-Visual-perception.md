@@ -103,7 +103,7 @@ use this as an independent check.
 Each figure sends out 36 geodesics from one point. The start velocities have unit
 length and are 10° apart. Dots mark every 500 ms.
 
-### Figure 5: planes through the egocentre
+### Figure 5 (reproduced in Python): planes through the egocentre
 
 ![Figure 5 of the 2018 paper, redrawn in Python](images/vision2018_fig5.png)
 
@@ -116,7 +116,7 @@ their arrows show the start velocities.
 * The lines bend more, and the dots spread faster, when the start is near. The
   distortion is strongest close to the observer.
 
-### Figure 6: at right angles to the line of sight
+### Figure 6 (reproduced in Python): at right angles to the line of sight
 
 ![Figure 6 of the 2018 paper, redrawn in Python](images/vision2018_fig6.png)
 
@@ -124,7 +124,7 @@ All start velocities are at right angles to the line of sight. The start is 5 m
 away, at eye level (a) or raised by 45° (b). The geodesics are great circles on a
 sphere around the observer. Seen from the centre, such circles look straight.
 
-### Figure 7: a tilted plane
+### Figure 7 (reproduced in Python): a tilted plane
 
 ![Figure 7 of the 2018 paper, redrawn in Python](images/vision2018_fig7.png)
 
