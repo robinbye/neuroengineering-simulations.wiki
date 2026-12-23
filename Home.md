@@ -2,9 +2,12 @@
 
 # The Riemannian Geometry Theory of Human Movement and Visual Perception
 
-> **Warning:** The Python port and the wiki were made with the help of Claude, an AI model from
-> Anthropic. They may contain mistakes. Where they differ from the published papers
-> or the original Matlab programs, trust the originals.
+> **Warning:** This Python port from the original Matlab and Simulink programs and the wiki were
+> automatically created by Claude, an AI model from Anthropic, with Robin T. Bye
+> guiding the process. Claude has run the code and its automatic tests, but the
+> authors have not yet run and tested it themselves. The code and the wiki may
+> contain mistakes. Where they differ from the published papers or the original
+> programs, trust the originals.
 
 This wiki explains the four papers by Peter D. Neilson, Megan D. Neilson and
 Robin T. Bye, and shows how to run the code behind their simulation figures.
