@@ -1,6 +1,6 @@
 *This repository is in honour of the late Peter D. Neilson and his wife Megan D. Neilson.*
 
-# Wiki: a Riemannian geometry theory of movement and vision
+# The Riemannian Geometry Theory of Human Movement and Visual Perception
 
 > **Warning:** The Python port and the wiki were made entirely by Claude, an AI model from
 > Anthropic. They may contain mistakes. Where they differ from the published papers
