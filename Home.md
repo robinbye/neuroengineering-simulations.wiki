@@ -2,7 +2,7 @@
 
 # The Riemannian Geometry Theory of Human Movement and Visual Perception
 
-> **Warning:** The Python port and the wiki were made entirely by Claude, an AI model from
+> **Warning:** The Python port and the wiki were made with the help of Claude, an AI model from
 > Anthropic. They may contain mistakes. Where they differ from the published papers
 > or the original Matlab programs, trust the originals.
 
