@@ -4,8 +4,10 @@
 
 > **Warning:** This Python port from the original Matlab and Simulink programs and the wiki were
 > automatically created by Claude, an AI model from Anthropic, with
-> [Robin T. Bye](https://github.com/robinbye) guiding the process. Claude has run the code and its automatic tests, but the
-> authors have not yet run and tested it themselves. The code and the wiki may
+> [Robin T. Bye](https://github.com/robinbye) guiding the process. Claude has run the code and its automatic tests, and
+> all of them pass. The arm movements agree with the saved Matlab curves to within
+> rounding error, and the paths in visual space to within 0.04 %
+> ([details](Reproduce-the-figures#run-the-tests)). The authors have not yet run and tested the code themselves. The code and the wiki may
 > contain mistakes. Where they differ from the published papers or the original
 > programs, trust the originals.
 
