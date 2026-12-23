@@ -149,12 +149,10 @@ published figures: [5](https://github.com/robinbye/neuroengineering-simulations/
 
 | Step | Python | Matlab |
 |---|---|---|
-| Geodesics | [`geodesics/visual.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/geodesics/visual.py) | `JNE2018/simspherical.m`, `JNE2018/simcartesian.m`, `JNE2018/Simulink/gtgsimulink.slx` |
-| Figure 5 | [`figures/vision2018_fig5.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/figures/vision2018_fig5.py) | `JNE2018/fig5plot.m` |
-| Figure 6 | [`figures/vision2018_fig6.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/figures/vision2018_fig6.py) | `JNE2018/fig6plot.m` |
-| Figure 7 | [`figures/vision2018_fig7.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/figures/vision2018_fig7.py) | `JNE2018/fig7plotSC.m` |
-
-The Matlab folder is called `JNE2018`, but this is the paper it belongs to.
+| Geodesics | [`geodesics/visual.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/geodesics/visual.py) | `Vision2018/simspherical.m`, `Vision2018/simcartesian.m`, `Vision2018/Simulink/gtgsimulink.slx` |
+| Figure 5 | [`figures/vision2018_fig5.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/figures/vision2018_fig5.py) | `Vision2018/fig5plot.m` |
+| Figure 6 | [`figures/vision2018_fig6.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/figures/vision2018_fig6.py) | `Vision2018/fig6plot.m` |
+| Figure 7 | [`figures/vision2018_fig7.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/figures/vision2018_fig7.py) | `Vision2018/fig7plotSC.m` |
 
 To follow three geodesics yourself:
 
@@ -181,4 +179,4 @@ grows by 1 each second. The second stays at 1 m, because that path is a circle.
   coordinates by default. Gaze coordinates break down for paths that pass straight
   above or below the observer.
 * **Figure 3, the logarithm curve,** has not been ported. Its Matlab files are in
-  `JNE2018/logplots`.
+  `Vision2018/logplots`.
