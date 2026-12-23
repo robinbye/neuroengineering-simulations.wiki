@@ -1,0 +1,14 @@
+**[Home](Home)**
+
+**[The big picture](Big-picture)**
+
+**Papers**
+* [2015: Geodesic synergies](Paper-2015-Geodesic-synergies)
+* [2018: Visual perception](Paper-2018-Visual-perception)
+* [2021: Synergy selection](Paper-2021-Synergy-selection)
+* [2022: Afterimages](Paper-2022-Afterimages)
+
+**Code**
+* [Reproduce the figures](Reproduce-the-figures)
+
+**[Glossary](Glossary)**
