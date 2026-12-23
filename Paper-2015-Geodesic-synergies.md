@@ -109,7 +109,7 @@ $`I_5=m_2l_1a_2`$. The free-motion accelerations follow from it:
 \end{aligned}
 ```
 
-### Figure 6
+### Figure 6 (reproduced in Python)
 
 ![Figure 6 of the 2015 paper, redrawn in Python](images/hms2015_fig6.png)
 
