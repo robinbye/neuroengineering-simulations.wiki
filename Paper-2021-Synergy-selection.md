@@ -83,7 +83,7 @@ both are warped. It uses the two-joint arm from 2015 and adds an eye, which
 sees the hand from 0.18 m above the plane of the arm and 0.21 m to the left of
 the shoulder.
 
-### Figure 4
+### Figure 4 (reproduced in Python)
 
 ![Figure 4 of the 2021 paper, redrawn in Python](images/vision2021_fig4.png)
 
