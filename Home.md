@@ -33,7 +33,7 @@ and how the two are connected.
 
 | Page | What it covers |
 |---|---|
-| [The big picture](Big-picture) | How the papers fit together, the idea they share, and how far it generalises |
+| [The Big Picture](Big-picture) | How the papers fit together, the idea they share, and how far it generalises |
 | [2015: The geodesic synergy hypothesis](Paper-2015-Geodesic-synergies) | Movement. Simulation: Figure 6 |
 | [2018: Binocular visual perception](Paper-2018-Visual-perception) | Vision. Simulations: Figures 5, 6 and 7 |
 | [2021: Synergy selection for visually-guided movement](Paper-2021-Synergy-selection) | Movement and vision together. Simulation: Figure 4 |
@@ -41,7 +41,7 @@ and how the two are connected.
 | [Reproduce the figures](Reproduce-the-figures) | Setup, commands, tests, and which Matlab file became which Python file |
 | [Glossary](Glossary) | The terms in plain words |
 
-**New to the theory?** Read [The big picture](Big-picture) first, then the
+**New to the theory?** Read [The Big Picture](Big-picture) first, then the
 papers in order. **Only here for the figures?** Go to
 [Reproduce the figures](Reproduce-the-figures).
 

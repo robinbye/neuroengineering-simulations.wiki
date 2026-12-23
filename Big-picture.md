@@ -1,4 +1,4 @@
-# The big picture
+# The Big Picture
 
 [Wiki home](Home) · first paper: [2015](Paper-2015-Geodesic-synergies)
 

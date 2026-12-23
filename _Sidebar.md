@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-**[The big picture](Big-picture)**
+**[The Big Picture](Big-picture)**
 
 **Papers**
 * [2015: Geodesic synergies](Paper-2015-Geodesic-synergies)

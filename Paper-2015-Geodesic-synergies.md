@@ -1,6 +1,6 @@
 # 2015: The geodesic synergy hypothesis
 
-[Wiki home](Home) · [Big picture](Big-picture) · next: [2018](Paper-2018-Visual-perception)
+[Wiki home](Home) · [Big Picture](Big-picture) · next: [2018](Paper-2018-Visual-perception)
 
 ## Reference
 

@@ -1,6 +1,6 @@
 # 2022: Afterimage illusions and size constancy
 
-[Wiki home](Home) · previous: [2021](Paper-2021-Synergy-selection) · next: [Big picture](Big-picture)
+[Wiki home](Home) · previous: [2021](Paper-2021-Synergy-selection) · next: [Big Picture](Big-picture)
 
 ## Reference
 
