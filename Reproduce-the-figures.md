@@ -27,16 +27,16 @@ Run these from `src/python`. Each takes a few seconds and writes an image to
 | Paper and figure | Command | Matlab original (in `src/matlab`) |
 |---|---|---|
 | [2015](Paper-2015-Geodesic-synergies), Figure 6 | `python figures/hms2015_fig6.py` | `HMS2015/gtggrid_hv.m` |
-| [2018](Paper-2018-Visual-perception), Figure 5 | `python figures/vision2018_fig5.py` | `JNE2018/fig5plot.m` |
-| [2018](Paper-2018-Visual-perception), Figure 6 | `python figures/vision2018_fig6.py` | `JNE2018/fig6plot.m` |
-| [2018](Paper-2018-Visual-perception), Figure 7 | `python figures/vision2018_fig7.py` | `JNE2018/fig7plotSC.m` |
-| [2021](Paper-2021-Synergy-selection), Figure 4 | `python figures/vision2021_fig4.py` | `HMS2019/gtggrid_thetas.m` |
-| The same in centimetres | `python figures/vision2021_fig4.py --unit cm` | `HMS2019/centimeters/` |
+| [2018](Paper-2018-Visual-perception), Figure 5 | `python figures/vision2018_fig5.py` | `Vision2018/fig5plot.m` |
+| [2018](Paper-2018-Visual-perception), Figure 6 | `python figures/vision2018_fig6.py` | `Vision2018/fig6plot.m` |
+| [2018](Paper-2018-Visual-perception), Figure 7 | `python figures/vision2018_fig7.py` | `Vision2018/fig7plotSC.m` |
+| [2021](Paper-2021-Synergy-selection), Figure 4 | `python figures/vision2021_fig4.py` | `Vision2021/gtggrid_thetas.m` |
+| The same in centimetres | `python figures/vision2021_fig4.py --unit cm` | `Vision2021/centimeters/` |
 
 The [2022](Paper-2022-Afterimages) paper has no simulation figure.
 
-The folder names are historical: `JNE2018` belongs to the *Vision* 2018 paper and
-`HMS2019` to the *Vision* 2021 paper.
+Each Matlab folder is named after the journal and year of its paper. `HMS` is
+*Human Movement Science*.
 
 ## Compare with the published figures
 
