@@ -120,6 +120,8 @@ their arrows show the start velocities.
 
 ![Figure 6 of the 2018 paper, redrawn in Python](images/vision2018_fig6.png)
 
+**[Turn this figure in 3D](https://robinbye.github.io/neuroengineering-simulations/#sphere)** in your browser.
+
 All start velocities are at right angles to the line of sight. The start is 5 m
 away, at eye level (a) or raised by 45° (b). The geodesics are great circles on a
 sphere around the observer. Seen from the centre, such circles look straight.
@@ -127,6 +129,8 @@ sphere around the observer. Seen from the centre, such circles look straight.
 ### Figure 7 (reproduced in Python): a tilted plane
 
 ![Figure 7 of the 2018 paper, redrawn in Python](images/vision2018_fig7.png)
+
+**[Turn this figure in 3D](https://robinbye.github.io/neuroengineering-simulations/#tilted)** in your browser.
 
 (a) The start velocities lie in a vertical plane, which is tilted 45° from the
 line of sight. The result is a mixture of circles and spirals, on a curved
