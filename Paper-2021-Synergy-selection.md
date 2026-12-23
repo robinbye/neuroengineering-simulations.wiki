@@ -120,12 +120,10 @@ Each takes a few seconds and writes an image to `output/`. See it
 
 | Step | Python | Matlab |
 |---|---|---|
-| Arm and geodesic grid | [`geodesics/arm.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/geodesics/arm.py) | `HMS2019/gtg_hms2015.slx` |
-| Gaze coordinates | [`geodesics/visual.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/geodesics/visual.py) | `HMS2019/gtggrid_thetas.m` |
-| Figure | [`figures/vision2021_fig4.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/figures/vision2021_fig4.py) | `HMS2019/gtggrid_thetas.m` |
-| Centimetre version | `--unit cm` | `HMS2019/centimeters/` |
-
-The Matlab folder is called `HMS2019`, but this is the paper it belongs to.
+| Arm and geodesic grid | [`geodesics/arm.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/geodesics/arm.py) | `Vision2021/gtg_hms2015.slx` |
+| Gaze coordinates | [`geodesics/visual.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/geodesics/visual.py) | `Vision2021/gtggrid_thetas.m` |
+| Figure | [`figures/vision2021_fig4.py`](https://github.com/robinbye/neuroengineering-simulations/blob/main/src/python/figures/vision2021_fig4.py) | `Vision2021/gtggrid_thetas.m` |
+| Centimetre version | `--unit cm` | `Vision2021/centimeters/` |
 
 To see where the hand appears to be:
 
