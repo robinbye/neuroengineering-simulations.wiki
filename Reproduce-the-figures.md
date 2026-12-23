@@ -54,10 +54,23 @@ are drawn with Matplotlib.
 pytest
 ```
 
-| Model | Checked against |
-|---|---|
-| Arm | every grid line stored in the saved Matlab figures for 2015 and 2021 |
-| Visual space | an exact formula, and saved Matlab figures |
+All 26 tests pass. The main ones compare the results with the original Matlab
+curves and with the mathematics:
+
+| What is compared | With what | Largest difference |
+|---|---|---|
+| Arm: every curve in Figure 6 (2015) and Figure 4 (2021) | the curves saved in Matlab | 2 × 10⁻¹³, which is rounding error |
+| Visual space: every set of paths in Figures 5 to 7 (2018) | an exact formula for the equations | 0.00004 % |
+| Visual space: five saved Matlab figures | the curves saved in Matlab | 0.04 % |
+
+The 0.04 % comes from Matlab's own step-by-step solution, which was run with a
+looser tolerance: the exact formula differs from the Matlab curves by the same
+amount. Other tests check the arm's geometry, the conversions between coordinates, and
+that the arm's kinetic energy becomes constant as the time step shrinks, as it
+should on a geodesic.
+
+The tests show that the Python code solves the same equations as the Matlab
+programs. They do not test the theory itself.
 
 ## How the code is organised
 
