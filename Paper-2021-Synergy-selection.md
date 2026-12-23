@@ -87,6 +87,8 @@ the shoulder.
 
 ![Figure 4 of the 2021 paper, redrawn in Python](images/vision2021_fig4.png)
 
+**[Turn panel (c) in 3D](https://robinbye.github.io/neuroengineering-simulations/#arm)** in your browser.
+
 The same grid is shown in three spaces:
 
 1. **(a) Joint angles.** A grid of geodesics from $`\theta_1=0.4152`$,
