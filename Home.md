@@ -1,4 +1,10 @@
+*This repository is in honour of the late Peter D. Neilson and his wife Megan D. Neilson.*
+
 # Wiki: a Riemannian geometry theory of movement and vision
+
+> **Warning:** The Python port and the wiki were made entirely by Claude, an AI model from
+> Anthropic. They may contain mistakes. Where they differ from the published papers
+> or the original Matlab programs, trust the originals.
 
 This wiki explains the four papers by Peter D. Neilson, Megan D. Neilson and
 Robin T. Bye, and shows how to run the code behind their simulation figures.
@@ -11,6 +17,17 @@ as a curved (Riemannian) space with its own way of measuring length. In such a
 space the natural paths are *geodesics*, the counterpart of straight lines. The
 papers use them to explain how we choose movements, how we see depth and size,
 and how the two are connected.
+
+## The papers
+
+1. Neilson, P. D., Neilson, M. D., & Bye, R. T. (2015). A Riemannian geometry theory of human movement: The geodesic synergy hypothesis. *Human Movement Science*, 44, 42–72.
+   [doi:10.1016/j.humov.2015.08.010](https://doi.org/10.1016/j.humov.2015.08.010) · [wiki page](Paper-2015-Geodesic-synergies)
+2. Neilson, P. D., Neilson, M. D., & Bye, R. T. (2018). A Riemannian Geometry Theory of Three-Dimensional Binocular Visual Perception. *Vision*, 2(4), 43.
+   [doi:10.3390/vision2040043](https://doi.org/10.3390/vision2040043) · [wiki page](Paper-2018-Visual-perception)
+3. Neilson, P. D., Neilson, M. D., & Bye, R. T. (2021). A Riemannian Geometry Theory of Synergy Selection for Visually-Guided Movement. *Vision*, 5(2), 26.
+   [doi:10.3390/vision5020026](https://doi.org/10.3390/vision5020026) · [wiki page](Paper-2021-Synergy-selection)
+4. Neilson, P. D., Neilson, M. D., & Bye, R. T. (2022). The Riemannian Geometry Theory of Visually-Guided Movement Accounts for Afterimage Illusions and Size Constancy. *Vision*, 6(2), 37.
+   [doi:10.3390/vision6020037](https://doi.org/10.3390/vision6020037) · [wiki page](Paper-2022-Afterimages)
 
 ## Pages
 
