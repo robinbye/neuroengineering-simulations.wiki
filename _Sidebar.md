@@ -2,7 +2,7 @@
 
 **[The Big Picture](Big-picture)**
 
-**[Air hockey in 3D](https://robinbye.github.io/neuroengineering-simulations/air-hockey/)**
+**[Moving objects in 3D](https://robinbye.github.io/neuroengineering-simulations/air-hockey/)**
 
 **[Interactive 3D figures](https://robinbye.github.io/neuroengineering-simulations/)**
 
