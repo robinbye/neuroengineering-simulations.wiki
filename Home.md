@@ -28,6 +28,10 @@ and how the two are connected.
 Watch or drag a puck and see how its size, speed and path look to an observer,
 or let the arm of the 2015 paper hit it into the goal.
 
+**[Turn the 3D figures yourself](https://robinbye.github.io/neuroengineering-simulations/)**:
+the original interactive figures, Figures 6 and 7 of the 2018 paper and
+Figure 4 of the 2021 paper.
+
 ## The papers
 
 1. Neilson, P. D., Neilson, M. D., & Bye, R. T. (2015). A Riemannian geometry theory of human movement: The geodesic synergy hypothesis. *Human Movement Science*, 44, 42–72.
