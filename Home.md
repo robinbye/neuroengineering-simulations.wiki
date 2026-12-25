@@ -24,9 +24,10 @@ space the natural paths are *geodesics*, the counterpart of straight lines. The
 papers use them to explain how we choose movements, how we see depth and size,
 and how the two are connected.
 
-**[Try it in your browser: air hockey as we see it](https://robinbye.github.io/neuroengineering-simulations/air-hockey/)**.
+**[Try it in your browser: moving objects as we see them](https://robinbye.github.io/neuroengineering-simulations/air-hockey/)**.
 Watch or drag a puck and see how its size, speed and path look to an observer,
-or let the arm of the 2015 paper hit it into the goal.
+or let the arm of the 2015 paper hit it into the goal. You can also watch a thrown ball,
+which gravity pulls down, and an arm with four joint angles that catches it.
 
 **[Turn the 3D figures yourself](https://robinbye.github.io/neuroengineering-simulations/)**:
 the original interactive figures, Figures 6 and 7 of the 2018 paper and
