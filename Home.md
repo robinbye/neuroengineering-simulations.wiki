@@ -24,6 +24,10 @@ space the natural paths are *geodesics*, the counterpart of straight lines. The
 papers use them to explain how we choose movements, how we see depth and size,
 and how the two are connected.
 
+**[Try it in your browser: air hockey as we see it](https://robinbye.github.io/neuroengineering-simulations/air-hockey/)**.
+Watch or drag a puck and see how its size, speed and path look to an observer,
+or let the arm of the 2015 paper hit it into the goal.
+
 ## The papers
 
 1. Neilson, P. D., Neilson, M. D., & Bye, R. T. (2015). A Riemannian geometry theory of human movement: The geodesic synergy hypothesis. *Human Movement Science*, 44, 42–72.
